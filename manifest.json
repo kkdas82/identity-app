@@ -1,6 +1,6 @@
 {
-  "name": "IDENTITY App",
-  "short_name": "IDENTITY",
+  "name": "Location App",
+  "short_name": "Location",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0b1320",

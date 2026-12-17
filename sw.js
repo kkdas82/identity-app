@@ -1,4 +1,4 @@
-const CACHE_NAME = 'identity-app-v1';
+const CACHE_NAME = 'location-app-v1';
 const FILES_TO_CACHE = [
   './',
   './index.html',
